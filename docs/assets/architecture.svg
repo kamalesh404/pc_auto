@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="320" rx="12" fill="#090d16" stroke="#1f2937"/>
+  <text x="440" y="38" font-family="sans-serif" font-size="18" font-weight="700" fill="#f9fafb" text-anchor="middle">
+    pc_auto Modular Architecture &amp; Execution Bounds
+  </text>
+
+  <!-- CLI & Input Layer -->
+  <g transform="translate(40, 75)">
+    <rect width="230" height="195" rx="8" fill="url(#cardBg)" stroke="#374151"/>
+    <text x="115" y="30" font-family="sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">CLI &amp; Configuration</text>
+    <text x="20" y="65" font-family="sans-serif" font-size="12" fill="#9ca3af">• Entrypoint: pc-auto</text>
+    <text x="20" y="90" font-family="sans-serif" font-size="12" fill="#9ca3af">• info / doctor / run</text>
+    <text x="20" y="115" font-family="sans-serif" font-size="12" fill="#9ca3af">• Environment Overrides</text>
+    <text x="20" y="140" font-family="sans-serif" font-size="12" fill="#9ca3af">• Schema &amp; Task Definitions</text>
+    <text x="20" y="165" font-family="sans-serif" font-size="12" fill="#6b7280">pc_auto.cli &amp; config</text>
+  </g>
+
+  <!-- Safety & Execution Core -->
+  <g transform="translate(325, 75)">
+    <rect width="230" height="195" rx="8" fill="url(#cardBg)" stroke="#10b981"/>
+    <text x="115" y="30" font-family="sans-serif" font-size="14" font-weight="700" fill="#10b981" text-anchor="middle">Safety &amp; Task Engine</text>
+    <text x="20" y="65" font-family="sans-serif" font-size="12" fill="#9ca3af">• Destructive Pattern Filter</text>
+    <text x="20" y="90" font-family="sans-serif" font-size="12" fill="#9ca3af">• Strict Subprocess Timeout</text>
+    <text x="20" y="115" font-family="sans-serif" font-size="12" fill="#9ca3af">• Isolated Env Variables</text>
+    <text x="20" y="140" font-family="sans-serif" font-size="12" fill="#9ca3af">• Exit Code &amp; Stdout Capture</text>
+    <text x="20" y="165" font-family="sans-serif" font-size="12" fill="#6b7280">pc_auto.tasks &amp; scheduler</text>
+  </g>
+
+  <!-- System Telemetry & History -->
+  <g transform="translate(610, 75)">
+    <rect width="230" height="195" rx="8" fill="url(#cardBg)" stroke="#a855f7"/>
+    <text x="115" y="30" font-family="sans-serif" font-size="14" font-weight="700" fill="#a855f7" text-anchor="middle">System Telemetry</text>
+    <text x="20" y="65" font-family="sans-serif" font-size="12" fill="#9ca3af">• CPU &amp; RAM Load Metrics</text>
+    <text x="20" y="90" font-family="sans-serif" font-size="12" fill="#9ca3af">• Disk Capacity &amp; Health</text>
+    <text x="20" y="115" font-family="sans-serif" font-size="12" fill="#9ca3af">• Process Watchdog</text>
+    <text x="20" y="140" font-family="sans-serif" font-size="12" fill="#9ca3af">• JSON Execution Audit Log</text>
+    <text x="20" y="165" font-family="sans-serif" font-size="12" fill="#6b7280">pc_auto.system</text>
+  </g>
+
+  <!-- Flow Arrows -->
+  <line x1="270" y1="172" x2="325" y2="172" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 4"/>
+  <polygon points="325,172 317,167 317,177" fill="#38bdf8"/>
+
+  <line x1="555" y1="172" x2="610" y2="172" stroke="#10b981" stroke-width="2" stroke-dasharray="4 4"/>
+  <polygon points="610,172 602,167 602,177" fill="#10b981"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#030712" />
+    </linearGradient>
+    <linearGradient id="cyanAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="240" rx="16" fill="url(#bg)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Terminal Window Graphic -->
+  <g transform="translate(60, 45)">
+    <rect width="220" height="150" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+    <rect width="220" height="26" rx="8" fill="#0f172a"/>
+    <circle cx="15" cy="13" r="4.5" fill="#ef4444"/>
+    <circle cx="28" cy="13" r="4.5" fill="#f59e0b"/>
+    <circle cx="41" cy="13" r="4.5" fill="#10b981"/>
+
+    <text x="18" y="55" font-family="'Courier New', monospace" font-size="12" fill="#06b6d4">$ pc-auto info</text>
+    <text x="18" y="78" font-family="'Courier New', monospace" font-size="11" fill="#94a3b8">CPU: 14.2%  RAM: 42%</text>
+    <text x="18" y="98" font-family="'Courier New', monospace" font-size="11" fill="#10b981">✓ Guardrails: Active</text>
+    <text x="18" y="118" font-family="'Courier New', monospace" font-size="11" fill="#38bdf8">✓ 12 Tasks Scheduled</text>
+  </g>
+
+  <!-- Typography -->
+  <text x="320" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="url(#cyanAccent)" letter-spacing="1.2">
+    pc_auto
+  </text>
+  <text x="320" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="500" fill="#9ca3af">
+    Python Desktop Automation Assistant &amp; Safe Task Scheduler
+  </text>
+
+  <!-- Badges / Tags -->
+  <g transform="translate(320, 155)">
+    <rect x="0" y="0" width="100" height="24" rx="12" fill="#1f2937" stroke="#374151"/>
+    <text x="50" y="16" font-family="sans-serif" font-size="11" fill="#38bdf8" font-weight="600" text-anchor="middle">PYTHON 3.10+</text>
+
+    <rect x="110" y="0" width="110" height="24" rx="12" fill="#1f2937" stroke="#374151"/>
+    <text x="165" y="16" font-family="sans-serif" font-size="11" fill="#34d399" font-weight="600" text-anchor="middle">SAFE BOUNDS</text>
+
+    <rect x="230" y="0" width="115" height="24" rx="12" fill="#1f2937" stroke="#374151"/>
+    <text x="287" y="16" font-family="sans-serif" font-size="11" fill="#a78bfa" font-weight="600" text-anchor="middle">TASK RUNNER</text>
+
+    <rect x="355" y="0" width="110" height="24" rx="12" fill="#1f2937" stroke="#374151"/>
+    <text x="410" y="16" font-family="sans-serif" font-size="11" fill="#f472b6" font-weight="600" text-anchor="middle">CROSS-PLATFORM</text>
+  </g>
+</svg>
