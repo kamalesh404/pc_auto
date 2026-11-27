@@ -93,3 +93,17 @@ class TaskRunner:
                 return data[-limit:] if isinstance(data, list) else []
         except Exception:
             return []
+
+    def get_summary(self, limit: int = 50) -> Dict[str, Any]:
+        """Compute execution summary statistics across recent task history."""
+        entries = self.get_history(limit=limit)
+        total = len(entries)
+        succeeded = sum(1 for item in entries if item.get("success") is True)
+        durations = [float(item.get("duration_seconds", 0.0)) for item in entries]
+        avg_duration = round(sum(durations) / total, 3) if total else 0.0
+        return {
+            "total": total,
+            "succeeded": succeeded,
+            "failed": total - succeeded,
+            "avg_duration_seconds": avg_duration,
+        }
