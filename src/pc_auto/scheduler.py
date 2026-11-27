@@ -20,6 +20,16 @@ class ScheduledTask:
     last_run_timestamp: Optional[str] = None
     last_status: Optional[str] = None
 
+    def is_due(self, now: Optional[datetime] = None) -> bool:
+        """Return True when interval_seconds have elapsed since last_run_timestamp."""
+        if not self.last_run_timestamp:
+            return True
+        current = now or datetime.now(timezone.utc)
+        last_dt = datetime.fromisoformat(self.last_run_timestamp)
+        if last_dt.tzinfo is None:
+            last_dt = last_dt.replace(tzinfo=timezone.utc)
+        return (current - last_dt).total_seconds() >= self.interval_seconds
+
 
 class TaskRunner:
     """Manages automation task definitions, execution, and execution history."""
