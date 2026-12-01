@@ -57,12 +57,24 @@ def run_command_task(
     config: Optional[SafeExecutionConfig] = None,
     timeout_seconds: Optional[int] = None,
     cwd: Optional[str] = None,
+    dry_run: bool = False,
 ) -> TaskResult:
     """Execute a system task command with safety boundaries and timeout controls."""
     cfg = config or SafeExecutionConfig()
     timeout = timeout_seconds or cfg.max_timeout_seconds
 
     validate_safety(command, cfg)
+
+    if dry_run:
+        return TaskResult(
+            task_name=task_name,
+            command=command,
+            success=True,
+            exit_code=0,
+            stdout="[dry-run] Command validated; execution skipped.",
+            stderr="",
+            duration_seconds=0.0,
+        )
 
     start_time = time.monotonic()
     try:
