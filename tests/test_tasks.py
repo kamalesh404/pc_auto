@@ -34,3 +34,18 @@ def test_run_command_task_timeout():
     )
     assert result.success is False
     assert "timed out" in result.error_message.lower()
+
+
+
+def test_run_command_task_dry_run():
+    result = run_command_task(
+        task_name="dry_check",
+        command="echo should_not_execute",
+        dry_run=True,
+    )
+    assert result.success is True
+    assert result.exit_code == 0
+    assert "dry-run" in result.stdout.lower()
+
+    with pytest.raises(TaskExecutionError):
+        run_command_task(task_name="blocked_dry", command="rm -rf /", dry_run=True)
